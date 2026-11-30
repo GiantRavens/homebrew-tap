@@ -4,7 +4,7 @@ class Mdbrowse < Formula
   desc "Web-to-markdown compiler and terminal browser for humans, agents, and OSINT"
   homepage "https://github.com/GiantRavens/mdbrowse"
   url "https://github.com/GiantRavens/mdbrowse/archive/refs/tags/v2.0.1.tar.gz"
-  sha256 "e2fa9bc24e0a367ef7404e5342ca2ac556fec18afd431e2dc8a070dbc88dfbcd"
+  sha256 "4253b29848efc4e220797b8f26b482d656af6db27e91ad130d0ca71bb46ef1d5"
   license "MIT"
   head "https://github.com/GiantRavens/mdbrowse.git", branch: "main"
 
