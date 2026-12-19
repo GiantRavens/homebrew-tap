@@ -2,7 +2,7 @@ class Punchlist < Formula
   desc "Markdown-native task and ticket system for humans and AI agents"
   homepage "https://github.com/GiantRavens/punchlist"
   url "https://github.com/GiantRavens/punchlist/archive/refs/tags/v1.4.0.tar.gz"
-  sha256 "9477c522906cacb654fbf270532027e1163c9beb71ec7bd59ec50112276eeb8a"
+  sha256 "ea03261d606f537202a653260c3f01296f57e6f535b695c884816723a24ff883"
   license "MIT"
   head "https://github.com/GiantRavens/punchlist.git", branch: "main"
 
