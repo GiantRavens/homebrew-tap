@@ -1,8 +1,8 @@
 class RetroTerminals < Formula
   desc "Retro terminal recreations for iTerm2 and Ghostty, with boot banners"
   homepage "https://github.com/GiantRavens/retro-terminals"
-  url "https://github.com/GiantRavens/retro-terminals/archive/refs/tags/v1.0.2.tar.gz"
-  sha256 "532bd3affc8fc1600d12dd540a6ab2e657011081ad2a6cc8333f0876bba99187"
+  url "https://github.com/GiantRavens/retro-terminals/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "77dd4700df384796f7847b846b7b178eb6783e65a31443be312d7f6b7e6df828"
   license "MIT"
   head "https://github.com/GiantRavens/retro-terminals.git", branch: "main"
 
