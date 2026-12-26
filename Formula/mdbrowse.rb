@@ -3,8 +3,8 @@ class Mdbrowse < Formula
 
   desc "Web-to-markdown compiler and terminal browser for humans, agents, and OSINT"
   homepage "https://github.com/GiantRavens/mdbrowse"
-  url "https://github.com/GiantRavens/mdbrowse/archive/refs/tags/v2.0.1.tar.gz"
-  sha256 "4253b29848efc4e220797b8f26b482d656af6db27e91ad130d0ca71bb46ef1d5"
+  url "https://github.com/GiantRavens/mdbrowse/archive/refs/tags/v2.2.0.tar.gz"
+  sha256 "c3f28ea5854fae9b7da73dbe1708920f9ebe1598e027fd03b64c7649989e8b99"
   license "MIT"
   head "https://github.com/GiantRavens/mdbrowse.git", branch: "main"
 
@@ -202,9 +202,16 @@ class Mdbrowse < Formula
 
   def caveats
     <<~EOS
-      mdb drives your installed Google Chrome when present.
-      Without Chrome, give Playwright its own engine once:
-        #{libexec}/bin/playwright install chromium
+      mdb installs its own Chromium (about 350 MB) the first time it
+      needs one, in its data folder, where other Playwright installs
+      cannot replace it. To install it now:
+        mdb --install-browser
+      Do not use a bare `playwright install`: it may be a different
+      Playwright version, installing into a different folder.
+
+      To use another browser, set MDB_CHROMIUM (an executable) or
+      MDB_BROWSERS_PATH (a browsers folder). See "Which browser mdb uses"
+      in the README.
     EOS
   end
 
